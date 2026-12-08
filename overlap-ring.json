@@ -1,0 +1,1 @@
+{"storage":[7,11,13,17],"profile":{"reads":6,"writes":3,"scratchBytes":12,"integerBits":16},"source":{"base":0,"stride":4},"output":{"base":1,"stride":3},"readContract":[[0,2],[0,3],[1,3]],"followUp":{"inputAddresses":[1,2,3]},"noFallback":{"reads":6,"writes":2,"scratchBytes":12,"integerBits":16}}

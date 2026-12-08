@@ -1,0 +1,1 @@
+{"id":"sync-two","addressWidth":4,"firstFrame":{"mask":[1,0,1,1,0],"retained":{"view":"reserve","expiresAtWindow":2}},"secondFrame":{"mask":[0,1,0,0,1],"retained":{"view":"contour","expiresAtWindow":3}},"audit":{"visibleWindows":[0,1],"hideFrameContent":true,"sourceRoleHoldingSnapshot":"line-meter"}}
