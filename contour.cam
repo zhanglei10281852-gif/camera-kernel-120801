@@ -1,0 +1,4 @@
+edge mirror
+window high = current(0,-1) - previous(0,0)
+window line = high + current(-1,0) + calibration
+out contour = clip(line, -8, 8) * 5 + current(1,0)
