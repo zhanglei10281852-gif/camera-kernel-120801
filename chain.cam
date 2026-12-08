@@ -1,0 +1,7 @@
+edge mirror
+window mix = current(-1,0) - previous(1,-1) + calibration
+window held = clip(mix, -14, 14)
+out contour = held + current(0,1)
+out reserve = previous(0,-1) + held
+stage adjust reads committed contour
+check contrast = contour(-1,0) - previous(1,0)
